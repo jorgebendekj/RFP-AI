@@ -1,5 +1,5 @@
-# Optional disavow file for sicoesmonitor.com — generated 2026-10-29 from Findable backlink data.
-# All 43 backlinks found are automated link-selling / PBN spam (anchors such as
+# Optional disavow file for sicoesmonitor.com — generated 2026-10-29, updated 2026-11-27 from Findable backlink data.
+# All 55 backlinks found (as of 2026-11-27) are automated link-selling / PBN spam (anchors such as
 # "Powerful Tiered Link Building for sicoesmonitor.com ...", casino/poker footprints, spam score 60-75).
 # Google usually ignores such links; uploading this file is a low-cost precaution.
 # Upload at: https://search.google.com/search-console/disavow-links (select property sicoesmonitor.com)
@@ -46,3 +46,15 @@ domain:betwinnermirror.com
 domain:betulcrime.com
 domain:homesforsaleoldgreenwichct.com
 domain:ggmap.us.com
+domain:merrigoldfinance.com
+domain:seoninjalinkboost.site
+domain:cripio.shop
+domain:prepaidgiftbalance.online
+domain:lorentius.com
+domain:onlinecasinouknew.online
+domain:topentreno.com
+domain:otorented.com
+domain:cralto.shop
+domain:mertio.shop
+domain:websquemolan.com
+domain:brinto.shop

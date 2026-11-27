@@ -1,6 +1,18 @@
 import Link from "next/link";
 import SiteFooter from "@/components/SiteFooter";
-import { BLOG_POSTS } from "@/lib/blogPosts";
+import { getPost } from "@/lib/blogPosts";
+
+// Guides that already bring the most Google clicks (Search Console), plus the newest SIGEP hub.
+const FEATURED_GUIDES = [
+  "sigep-bolivia-que-es-modulos-para-que-sirve",
+  "registro-beneficiario-sigep-bolivia",
+  "certificado-rupe-bolivia-generar-verificar-ingresar",
+  "sicoes-requerimiento-de-personal-2026",
+  "que-es-anpe-bolivia",
+  "como-postular-en-sicoes-paso-a-paso",
+]
+  .map((slug) => getPost(slug))
+  .filter((p): p is NonNullable<typeof p> => !!p);
 import {
   Radar,
   Bell,
@@ -434,14 +446,29 @@ export default function LandingPage() {
         <section aria-labelledby="guias-heading" style={{ marginBottom: "96px" }}>
           <div style={{ textAlign: "center", marginBottom: "32px" }}>
             <h2 id="guias-heading" style={{ fontSize: "clamp(1.25rem, 2.5vw, 1.875rem)", fontWeight: 700, marginBottom: "10px" }}>
-              Guías para vender al Estado boliviano
+              Guías y trámites más buscados
             </h2>
             <p style={{ color: "var(--muted)", fontSize: "0.9375rem" }}>
               <Link href="/blog" style={{ color: "var(--accent)", textDecoration: "none" }}>Ver todas las guías →</Link>
             </p>
+            <div style={{ display: "flex", flexWrap: "wrap", gap: "8px", justifyContent: "center", marginTop: "16px" }}>
+              {[
+                ["/blog/que-es-sicoes-bolivia", "Qué es SICOES"],
+                ["/blog/como-registrarse-en-el-rupe-bolivia", "RUPE"],
+                ["/blog/registro-beneficiario-sigep-bolivia", "SIGEP"],
+                ["/blog/documento-base-de-contratacion-dbc-bolivia", "DBC"],
+                ["/blog/que-es-anpe-bolivia", "ANPE"],
+                ["/blog/consultor-individual-de-linea-bolivia", "Consultor de línea"],
+                ["/blog/convocatorias-de-personal-sicoes-por-ciudad", "Personal por ciudad"],
+              ].map(([href, label]) => (
+                <Link key={href} href={href} className="chip" style={{ fontSize: "0.8125rem", padding: "6px 14px", textDecoration: "none" }}>
+                  {label}
+                </Link>
+              ))}
+            </div>
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "16px" }}>
-            {BLOG_POSTS.slice(0, 3).map((p) => (
+            {FEATURED_GUIDES.map((p) => (
               <Link key={p.slug} href={`/blog/${p.slug}`} className="card"
                 style={{ padding: "24px", textDecoration: "none", color: "var(--text)" }}>
                 <h3 style={{ fontSize: "0.9375rem", fontWeight: 600, marginBottom: "8px" }}>{p.title}</h3>

@@ -1,3 +1,4 @@
+import { unstable_cache } from "next/cache";
 import { adminDb } from "@/lib/instantAdmin";
 import { KEYWORD_PRESETS, COMPANY_TYPES } from "@/lib/companyKeywords";
 
@@ -57,10 +58,24 @@ export const CATEGORIES: Record<string, { name: string; slug: string }> = {
 
 // ─── Data fetching ────────────────────────────────────────────────────────────
 
-export async function getTenders(): Promise<CachedTender[]> {
-  try {
+/**
+ * One cached read of the whole tenders table, shared by every public page and by
+ * generateMetadata + page render (before, each of those did its own database query on
+ * every request, which made the location pages slow: ~1.7 s in the SEO audit).
+ * A failed query throws inside the cached function, so a failure is never cached.
+ */
+const fetchTenders = unstable_cache(
+  async (): Promise<CachedTender[]> => {
     const res = await adminDb.query({ siceosTenders: {} });
     return (res.siceosTenders as unknown as CachedTender[]) || [];
+  },
+  ["siceos-public-tenders"],
+  { revalidate: 1800 }
+);
+
+export async function getTenders(): Promise<CachedTender[]> {
+  try {
+    return await fetchTenders();
   } catch {
     return [];
   }
@@ -69,8 +84,7 @@ export async function getTenders(): Promise<CachedTender[]> {
 /** Like getTenders but tells the caller whether the query succeeded (a failure is not "no tenders"). */
 export async function getTendersChecked(): Promise<{ ok: boolean; tenders: CachedTender[] }> {
   try {
-    const res = await adminDb.query({ siceosTenders: {} });
-    return { ok: true, tenders: (res.siceosTenders as unknown as CachedTender[]) || [] };
+    return { ok: true, tenders: await fetchTenders() };
   } catch {
     return { ok: false, tenders: [] };
   }

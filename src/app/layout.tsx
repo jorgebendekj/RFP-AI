@@ -13,11 +13,11 @@ const siteUrl = "https://www.sicoesmonitor.com";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "SICOES Bolivia: convocatorias y alertas diarias con IA",
+    default: "SICOES Bolivia hoy: convocatorias vigentes y alertas gratis",
     template: "%s | SICOES Monitor",
   },
   description:
-    "Convocatorias y licitaciones de SICOES Bolivia con IA. Resumen diario a las 9am según tu rubro, por email. Gratis.",
+    "Convocatorias SICOES vigentes por departamento y rubro, y guías de RUPE, SIGEP y ANPE. Recibe un resumen diario con IA a las 9am. Gratis.",
   keywords: [
     "SICOES",
     "SICOES Bolivia",
