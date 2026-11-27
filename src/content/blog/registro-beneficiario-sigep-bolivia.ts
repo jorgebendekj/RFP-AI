@@ -10,7 +10,7 @@ const post: BlogPost = {
     "El SIGEP (Sistema de Gestión Pública) de Bolivia exige el Registro de Beneficiario para que una persona o empresa reciba pagos del Estado. Según la guía operativa, se ingresa con cédula de identidad, se completan datos generales, dirección, representantes y cuentas bancarias. No es el RUPE de sicoes.gob.bo: son registros distintos y SICOES Monitor no tramita ninguno.",
   category: "Registro y trámites",
   datePublished: "2026-10-02",
-  dateModified: "2026-10-02",
+  dateModified: "2026-11-27",
   keywords: [
     "sigep beneficiario",
     "registro beneficiario sigep",
@@ -317,6 +317,16 @@ const post: BlogPost = {
           tone: "tip",
           title: "Cuando seas consultor, pregunta a la entidad",
           text: "La entidad que te contrata suele tener un área encargada de pagos o de sistemas que conoce los pasos internos. No tengas reparo en consultar antes de firmar el contrato.",
+        },
+      ],
+    },
+    {
+      id: "mas-guias-de-sigep",
+      heading: "¿Qué otras guías de SIGEP te pueden servir?",
+      blocks: [
+        {
+          type: "p",
+          text: "Si ya sabes cómo registrarte y ahora necesitas el comprobante, o quieres entender el sistema completo, estas guías completan el recorrido: [SIGEP Bolivia: qué es, para qué sirve y sus módulos](/blog/sigep-bolivia-que-es-modulos-para-que-sirve) y [cómo ingresar y descargar el formulario de beneficiario](/blog/sigep-ingresar-y-descargar-formulario-de-beneficiario). Para la relación con el RUPE, lee [RUPE y SIGEP: diferencias](/blog/rupe-y-sigep-diferencias-bolivia).",
         },
       ],
     },

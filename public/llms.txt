@@ -30,6 +30,12 @@ Language: Spanish (es-BO). Country: Bolivia. Support: jbendek@ribentek.com
 - [Tenders in Bolivia by department](https://www.sicoesmonitor.com/blog/licitaciones-bolivia-por-departamento)
 
 Full text of every guide in one file: https://www.sicoesmonitor.com/llms-full.txt — RSS: https://www.sicoesmonitor.com/blog/feed.xml
+- [SIGEP Bolivia: what it is, what it is for, modules](https://www.sicoesmonitor.com/blog/sigep-bolivia-que-es-modulos-para-que-sirve)
+- [SIGEP: how to sign in and download the beneficiary form](https://www.sicoesmonitor.com/blog/sigep-ingresar-y-descargar-formulario-de-beneficiario)
+- [SIGEP beneficiary registration](https://www.sicoesmonitor.com/blog/registro-beneficiario-sigep-bolivia)
+- [RUPE certificate: generate, verify, sign in](https://www.sicoesmonitor.com/blog/certificado-rupe-bolivia-generar-verificar-ingresar)
+- [Individual line consultant (consultor individual de línea)](https://www.sicoesmonitor.com/blog/consultor-individual-de-linea-bolivia)
+- [Compro Hecho en Bolivia, Mercado Virtual and electronic auction](https://www.sicoesmonitor.com/blog/compro-hecho-en-bolivia-mercado-virtual-subasta)
 
 ## Browse by municipality
 Sacaba, El Alto, Quillacollo, Tiquipaya, Vinto, Viacha, Sucre — https://www.sicoesmonitor.com/licitaciones/municipio/{slug}

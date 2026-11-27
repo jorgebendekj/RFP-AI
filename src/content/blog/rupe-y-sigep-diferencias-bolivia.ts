@@ -10,7 +10,7 @@ const post: BlogPost = {
     "El RUPE (Registro Único de Proveedores del Estado) habilita a un proveedor para contratar con el Estado y se accede desde sicoes.gob.bo. El Registro de Beneficiario del SIGEP (Sistema de Gestión Pública) sirve para recibir pagos del Estado en Bolivia. Son registros distintos, y algunas convocatorias, sobre todo de consultoría individual, piden ambos. Confirma siempre en el DBC.",
   category: "Registro y trámites",
   datePublished: "2026-10-02",
-  dateModified: "2026-10-02",
+  dateModified: "2026-11-27",
   keywords: [
     "rupe sigep",
     "sigep rupe",
@@ -327,6 +327,16 @@ const post: BlogPost = {
           tone: "tip",
           title: "Guarda evidencia",
           text: "Toma capturas de cada etapa de los registros y conserva el certificado y los datos de verificación. Si debes consultar con soporte, te ahorrará tiempo. Para las observaciones que descalifican propuestas ya presentadas, revisa [errores que descalifican propuestas](/blog/errores-que-descalifican-propuestas-licitaciones-bolivia).",
+        },
+      ],
+    },
+    {
+      id: "guias-de-sigep",
+      heading: "¿Dónde sigo con el SIGEP después de esta guía?",
+      blocks: [
+        {
+          type: "p",
+          text: "Para entender el sistema completo y sus módulos, lee [SIGEP Bolivia: qué es, para qué sirve y sus módulos](/blog/sigep-bolivia-que-es-modulos-para-que-sirve). Para registrarte, sigue [el registro de beneficiario SIGEP](/blog/registro-beneficiario-sigep-bolivia), y para el comprobante, [cómo ingresar y descargar el formulario de beneficiario](/blog/sigep-ingresar-y-descargar-formulario-de-beneficiario).",
         },
       ],
     },

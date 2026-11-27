@@ -9,7 +9,7 @@ const post: BlogPost = {
   tldr: "El SICOES (Sistema de Contrataciones Estatales de Bolivia) es el portal oficial, sicoes.gob.bo, administrado por el Ministerio de Economía y Finanzas Públicas, donde las entidades públicas publican convocatorias para contratar bienes, obras, servicios y consultorías. Cada proceso tiene un CUCE. Para ofertar se necesita estar registrado en el RUPE y leer el DBC de cada proceso.",
   category: "Fundamentos",
   datePublished: "2026-10-02",
-  dateModified: "2026-10-29",
+  dateModified: "2026-11-27",
   keywords: [
     "SICOES Bolivia",
     "qué es el SICOES",
@@ -273,7 +273,7 @@ const post: BlogPost = {
           head: ["Quiero…", "Guía"],
           rows: [
             ["Registrarme como proveedor", "[Cómo registrarse en el RUPE](/blog/como-registrarse-en-el-rupe-bolivia) y [certificado RUPE: generar, verificar e ingresar](/blog/certificado-rupe-bolivia-generar-verificar-ingresar)"],
-            ["Entender el SIGEP y el cobro", "[RUPE y SIGEP: diferencias](/blog/rupe-y-sigep-diferencias-bolivia) y [registro de beneficiario SIGEP](/blog/registro-beneficiario-sigep-bolivia)"],
+            ["Entender el SIGEP y el cobro", "[SIGEP: qué es y sus módulos](/blog/sigep-bolivia-que-es-modulos-para-que-sirve), [RUPE y SIGEP: diferencias](/blog/rupe-y-sigep-diferencias-bolivia), [registro de beneficiario](/blog/registro-beneficiario-sigep-bolivia) y [formulario de beneficiario](/blog/sigep-ingresar-y-descargar-formulario-de-beneficiario)"],
             ["Presentar una propuesta", "[Cómo postular en SICOES paso a paso](/blog/como-postular-en-sicoes-paso-a-paso) y [qué es el DBC](/blog/documento-base-de-contratacion-dbc-bolivia)"],
             ["Entender las modalidades", "[Modalidades de contratación](/blog/modalidades-de-contratacion-estatal-bolivia), [qué es el ANPE](/blog/que-es-anpe-bolivia) y [contratación menor](/blog/contratacion-menor-bolivia)"],
             ["Buscar empleo o consultorías", "[Requerimiento de personal 2026](/blog/sicoes-requerimiento-de-personal-2026), [convocatorias de personal por ciudad](/blog/convocatorias-de-personal-sicoes-por-ciudad) y [consultor individual de línea](/blog/consultor-individual-de-linea-bolivia)"],

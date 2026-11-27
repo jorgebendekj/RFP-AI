@@ -21,12 +21,14 @@ import certificadoRupe from "@/content/blog/certificado-rupe-bolivia-generar-ver
 import sigepBenef from "@/content/blog/registro-beneficiario-sigep-bolivia";
 import consultorLinea from "@/content/blog/consultor-individual-de-linea-bolivia";
 import comproHB from "@/content/blog/compro-hecho-en-bolivia-mercado-virtual-subasta";
+import sigepHub from "@/content/blog/sigep-bolivia-que-es-modulos-para-que-sirve";
+import sigepForm from "@/content/blog/sigep-ingresar-y-descargar-formulario-de-beneficiario";
 
 export type { BlogPost, BlogSection, Block } from "./blogTypes";
 
 export const BLOG_POSTS: BlogPost[] = [
   queEsSicoes, rupe, certificadoRupe, modalidades, anpe, menor, encontrar, ingresar,
-  postular, rupeSigep, sigepBenef, personal, personalCiudad, consultorLinea,
+  postular, rupeSigep, sigepHub, sigepBenef, sigepForm, personal, personalCiudad, consultorLinea,
   porDepartamento, comproHB, ganar, dbc, errores, herramientas, glosario,
 ];
 

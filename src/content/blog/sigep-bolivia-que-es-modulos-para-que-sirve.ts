@@ -391,7 +391,7 @@ const post: BlogPost = {
     },
     {
       q: "¿El SIGEP es gratis?",
-      a: "Este artículo no afirma costos porque las fuentes consultadas no los establecen. Las guías oficiales describen el procedimiento de registro sin indicar un cobro, pero no podemos garantizarlo. Consulta la guía vigente en portal.sigep.gob.bo y, ante cualquier cobro que te pidan, confirma con la entidad contratante y con canales oficiales antes de pagar.",
+      a: "Este artículo no afirma costos porque las fuentes consultadas no los establecen. Consulta la guía vigente en portal.sigep.gob.bo y, ante cualquier cobro que te pidan, confirma con la entidad contratante y con canales oficiales antes de pagar.",
     },
     {
       q: "¿Cuáles son los módulos del SIGEP?",
