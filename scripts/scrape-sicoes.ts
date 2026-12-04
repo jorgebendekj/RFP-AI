@@ -158,6 +158,38 @@ function parseSICOESTable(html: string): RawTender[] {
   return tenders;
 }
 
+// ─── Navigation with retry ──────────────────────────────────────────────────
+// SICOES occasionally stalls (no response at all, not even a Cloudflare
+// challenge) for a run or two in a row. A single 60s timeout used to fail
+// the whole job immediately; retrying a few times with a short cooldown
+// gives transient network/WAF hiccups a chance to clear before we give up.
+
+async function gotoWithRetry(
+  page: Page,
+  url: string,
+  opts: { waitUntil: "domcontentloaded"; timeout: number },
+  attempts = 3
+): Promise<PWResponse | null> {
+  let lastErr: unknown;
+  for (let i = 1; i <= attempts; i++) {
+    try {
+      return await page.goto(url, opts);
+    } catch (err) {
+      lastErr = err;
+      console.error(
+        `[scraper] Navigation attempt ${i}/${attempts} to ${url} failed:`,
+        err instanceof Error ? err.message : err
+      );
+      if (i < attempts) {
+        const waitMs = 15000 * i;
+        console.log(`[scraper] Retrying in ${waitMs / 1000}s...`);
+        await page.waitForTimeout(waitMs);
+      }
+    }
+  }
+  throw lastErr;
+}
+
 // ─── Keyword aggregation ────────────────────────────────────────────────────
 
 async function getAllKeywords(): Promise<string[]> {
@@ -252,7 +284,7 @@ async function main() {
     // unless we include a valid token in the URL. The token lives in a hidden
     // <input id="token"> on every page (see SICOES portal.js → irLink()).
     console.log(`[scraper] Step 1: Navigating to portal index to obtain token...`);
-    const indexResp = await page.goto(`${SICOES_BASE}/portal/index.php`, {
+    const indexResp = await gotoWithRetry(page, `${SICOES_BASE}/portal/index.php`, {
       waitUntil: "domcontentloaded",
       timeout: 60000,
     });
@@ -279,7 +311,7 @@ async function main() {
     // ── Step 2: Navigate to convocatorias.php WITH the token ─────────────────
     const searchUrl = `${SICOES_URL}&token=${token}`;
     console.log(`[scraper] Step 2: Navigating to search page with token...`);
-    const convResp = await page.goto(searchUrl, {
+    const convResp = await gotoWithRetry(page, searchUrl, {
       waitUntil: "domcontentloaded",
       timeout: 60000,
     });
